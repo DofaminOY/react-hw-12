@@ -1,0 +1,14 @@
+.values {
+  margin-top: 22px;
+}
+
+.text {
+  margin: 0 0 22px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.value {
+  font-weight: 700;
+}
